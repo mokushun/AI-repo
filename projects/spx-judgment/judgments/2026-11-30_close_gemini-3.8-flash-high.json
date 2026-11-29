@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "created_utc": "2026-11-29T22:30:39+00:00",
+    "jst_date": "2026-11-30",
+    "slot": "close",
+    "input_file": "2026-11-30_close.md",
+    "input_sha256": "acdcfb0e0f7ed635cba4a3a10cca295e9e078693f8536ff229981837efe071d8",
+    "prompt_version": "v3",
+    "model": "gemini-3.8-flash-high",
+    "runner": "agy",
+    "effort": null,
+    "elapsed_sec": 71.9,
+    "quota_before_pct": {
+      "gemini": 99.0,
+      "claude_gpt": 91.0
+    },
+    "quota_after_pct": {
+      "gemini": 97.0,
+      "claude_gpt": 91.0
+    },
+    "quota_used_pct_points": {
+      "gemini": 2.0,
+      "claude_gpt": 0.0
+    },
+    "repaired": []
+  },
+  "judgment": {
+    "target_date": "2026-11-30",
+    "bias": "neutral",
+    "p_up": 0.5,
+    "confidence": 0.3,
+    "event_risk": "low",
+    "key_factors": [
+      "市場数値: VIXは23.81（前日比 -4.48／-18.8%）［2026-11-27T13:15:00 ET］",
+      "価格の動き: S&P500終値 7,302.1［2026-11-27］1日 +1.09% / 5日 +5.00%",
+      "価格の動き: S&P500は20日平均線比 -1.2%、50日平均線比 -3.9%［2026-11-27］",
+      "市場数値: 米10年債利回り 4.94%（前日比 +0.09）［2026-11-27］"
+    ],
+    "stand_aside": true,
+    "missing_data": [
+      "2026-11-30当日の市場数値・価格動向",
+      "SPXオプションデータ（IV・スキュー・GEX等）の欠損",
+      "2026-11-27のVIXおよびオプションの引け値（13時台の途中データのみ）"
+    ]
+  }
+}

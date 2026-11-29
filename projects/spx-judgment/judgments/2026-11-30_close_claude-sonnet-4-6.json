@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "created_utc": "2026-11-29T22:30:39+00:00",
+    "jst_date": "2026-11-30",
+    "slot": "close",
+    "input_file": "2026-11-30_close.md",
+    "input_sha256": "acdcfb0e0f7ed635cba4a3a10cca295e9e078693f8536ff229981837efe071d8",
+    "prompt_version": "v3",
+    "model": "claude-sonnet-4-6",
+    "runner": "agy",
+    "effort": null,
+    "elapsed_sec": 27.1,
+    "quota_before_pct": {
+      "gemini": 97.0,
+      "claude_gpt": 91.0
+    },
+    "quota_after_pct": {
+      "gemini": 97.0,
+      "claude_gpt": 87.0
+    },
+    "quota_used_pct_points": {
+      "gemini": 0.0,
+      "claude_gpt": 4.0
+    },
+    "repaired": []
+  },
+  "judgment": {
+    "target_date": "2026-11-30",
+    "bias": "bullish",
+    "p_up": 0.6,
+    "confidence": 0.45,
+    "event_risk": "mid",
+    "key_factors": [
+      "価格の動き／SPX前日+1.09%・5日+5.00%と短期モメンタム強く、20日レンジ中央（50%）に回復",
+      "市場数値／VIX 23.81（前日比-18.8%）と急低下し、直近の恐怖後退を示す［2026-11-27T13:15ET］",
+      "経済指標／実質GDP+4.3%・新規失業保険申請189千件と景気指標が強く地合いを支持",
+      "市場数値／米10年債利回り4.94%（前日比+0.09pt）と上昇継続で株式バリュエーションへの逆風残る"
+    ],
+    "stand_aside": false,
+    "missing_data": [
+      "SPXオプションデータ（GEX・ATM IV・put/call比）が全て欠損で需給・ヘッジ圧力が不明",
+      "VIX・利回りの観測日が2026-11-27で、2026-11-30当日の開場前状況は未確認",
+      "対象日（2026-11-30）の寄り付き前の材料（週末ニュース・アジア市場動向）が入力にない"
+    ]
+  }
+}

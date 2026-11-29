@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "created_utc": "2026-11-29T22:30:39+00:00",
+    "jst_date": "2026-11-30",
+    "slot": "close",
+    "input_file": "2026-11-30_close.md",
+    "input_sha256": "acdcfb0e0f7ed635cba4a3a10cca295e9e078693f8536ff229981837efe071d8",
+    "prompt_version": "v3",
+    "model": "codex:gpt-6-luna",
+    "runner": "codex",
+    "effort": null,
+    "elapsed_sec": 11.3,
+    "quota_before_pct": null,
+    "quota_after_pct": null,
+    "quota_used_pct_points": null,
+    "repaired": []
+  },
+  "judgment": {
+    "target_date": "2026-11-30",
+    "bias": "neutral",
+    "p_up": 0.5,
+    "confidence": 0.3,
+    "event_risk": "mid",
+    "key_factors": [
+      "価格の動き：11/27は+1.09%、直近5日も上昇したが、20日比は-3.76%。",
+      "市場数値：VIXは11/27 13:15 ET時点で23.81、前日比-4.48（-18.8%）。",
+      "ニュース：金曜の上昇を転換点とみる見出しがある一方、紅海情勢やOPEC+協議の見出しもある。",
+      "経済指標：次の雇用関連指標は12/1、Employment Situationは12/4予定。"
+    ],
+    "stand_aside": true,
+    "missing_data": [
+      "対象日の通常取引は入力取得時刻より後で、当日の価格・市場数値は未観測。",
+      "SPXオプション集計値は有効な満期がなく、前回比も算出されていない。"
+    ]
+  }
+}
