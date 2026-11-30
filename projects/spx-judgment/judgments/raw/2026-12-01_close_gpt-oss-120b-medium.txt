@@ -1,0 +1,1 @@
+{"target_date":"2026-12-01","bias":"neutral","p_up":0.5,"confidence":0.3,"event_risk":"mid","key_factors":["市場数値: VIX 21.96 (‑7.8%) 大幅下落、リスク低減","オプション: GEX近似 +47億 (全満期) と +17億 (最短) 増加、買い圧力示唆","ニュース: AI関連株（Alphabet, Nvidia）上昇でテクノロジーセクター強気","missing_data: 2026‑12‑01 のS&P500終値が未提供、方向判断不可"],"stand_aside":false,"missing_data":["2026-12-01 のS&P500終値"]

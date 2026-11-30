@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "created_utc": "2026-11-30T22:30:44+00:00",
+    "jst_date": "2026-12-01",
+    "slot": "close",
+    "input_file": "2026-12-01_close.md",
+    "input_sha256": "7922f0d18943e793fb99a3c2e8bfb23a0072596353d998dbdd7dfa8e2e8e0e8e",
+    "prompt_version": "v3",
+    "model": "codex:gpt-6-luna",
+    "runner": "codex",
+    "effort": null,
+    "elapsed_sec": 9.9,
+    "quota_before_pct": null,
+    "quota_after_pct": null,
+    "quota_used_pct_points": null,
+    "repaired": []
+  },
+  "judgment": {
+    "target_date": "2026-12-01",
+    "bias": "bullish",
+    "p_up": 0.56,
+    "confidence": 0.4,
+    "event_risk": "mid",
+    "key_factors": [
+      "価格の動き：S&P500は11/30に+0.66%、直近5日も上昇",
+      "市場数値：VIXは11/30 ETに21.96、前日比-1.85（-7.8%）",
+      "オプション：前回比でATM IVは-5.4pt、GEX近似は+47億",
+      "経済指標：当日JOLTS予定。結果は未発表"
+    ],
+    "stand_aside": false,
+    "missing_data": [
+      "対象日12/01の通常取引は入力時点で未開始。終値や当日の値動きは不明"
+    ]
+  }
+}
