@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "created_utc": "2026-11-30T22:31:37+00:00",
+    "jst_date": "2026-12-01",
+    "slot": "close",
+    "input_file": "2026-12-01_close.md",
+    "input_sha256": "ef9b9c0aabc070d622eeaab42668f2b8dbfca516b47462384825683ef1e4fb04",
+    "prompt_version": "v3",
+    "model": "muse-spark",
+    "effort": null,
+    "elapsed_sec": null,
+    "quota_before_pct": null,
+    "quota_after_pct": null,
+    "quota_used_pct_points": null,
+    "repaired": [],
+    "recovered_from_raw": "2026-12-01_close_muse.txt"
+  },
+  "judgment": {
+    "target_date": "2026-12-01",
+    "bias": "bullish",
+    "p_up": 0.58,
+    "confidence": 0.55,
+    "event_risk": "mid",
+    "key_factors": [
+      "価格の動き：S&P500は3日連続上昇し11/30は+0.66%、Nasdaq100も+1.21%と上昇基調",
+      "市場数値：VIXが前日比-7.8%の21.96へ急低下しリスク回避が後退",
+      "オプション：ATM IVが前回比-5.4pt低下、GEX近似+47億増と需給は落ち着き方向",
+      "経済指標：実質GDP+4.3%、新規失業保険申請189千件と景気は堅調"
+    ],
+    "stand_aside": false,
+    "missing_data": [
+      "JOLTSの結果（12/01発表予定・未発表）",
+      "米2年債利回りの11/30当日分（11/27分のみでやや古い）"
+    ]
+  }
+}
