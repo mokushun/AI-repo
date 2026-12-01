@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "created_utc": "2026-12-01T22:31:50+00:00",
+    "jst_date": "2026-12-02",
+    "slot": "close",
+    "input_file": "2026-12-02_close.md",
+    "input_sha256": "56ebde3ef11b4b37c115337f629959858644db532277e6a5bc29a9c21da510c1",
+    "prompt_version": "v3",
+    "model": "muse-spark",
+    "effort": null,
+    "elapsed_sec": null,
+    "quota_before_pct": null,
+    "quota_after_pct": null,
+    "quota_used_pct_points": null,
+    "repaired": [],
+    "recovered_from_raw": "2026-12-02_close_muse.txt"
+  },
+  "judgment": {
+    "bias": "bullish",
+    "confidence": 0.5,
+    "event_risk": "mid",
+    "key_factors": [
+      "価格の動き: 5日連続上昇で5日+2.90%、Nasdaq100も5日+4.90%",
+      "市場数値: VIXが前日比-12.3%と急低下しリスク回避が後退",
+      "オプション: ATM IVが-3.6pt低下、GEX近似+53億増で安定寄り",
+      "ニュース: ホルムズ海峡関連の報道で原油+4.57%、地政学リスクが重し"
+    ],
+    "missing_data": [
+      "米2年・10年債利回りは[2026-11-30]時点の値のみで当日分が未公表"
+    ],
+    "p_up": 0.58,
+    "stand_aside": false,
+    "target_date": "2026-12-02"
+  }
+}
