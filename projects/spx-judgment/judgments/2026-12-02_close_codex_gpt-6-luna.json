@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "created_utc": "2026-12-01T22:30:58+00:00",
+    "jst_date": "2026-12-02",
+    "slot": "close",
+    "input_file": "2026-12-02_close.md",
+    "input_sha256": "3f62ec3785ca532426e6f888dd26c52dd5b9c6581df58eab7e666dc72becfc9b",
+    "prompt_version": "v3",
+    "model": "codex:gpt-6-luna",
+    "runner": "codex",
+    "effort": null,
+    "elapsed_sec": 10.5,
+    "quota_before_pct": null,
+    "quota_after_pct": null,
+    "quota_used_pct_points": null,
+    "repaired": []
+  },
+  "judgment": {
+    "target_date": "2026-12-02",
+    "bias": "neutral",
+    "p_up": 0.52,
+    "confidence": 0.31,
+    "event_risk": "high",
+    "key_factors": [
+      "価格の動き：S&P500 CFDは12/01に+0.78%、直近5日連続で上昇",
+      "市場数値：VIXは12/01 16:15 ET時点で19.26、前日比-12.3%",
+      "オプション：前回比でATM IV平均-3.5pt、GEX近似+55億",
+      "ニュース：12/02 06:25 JSTに米株高、AI取引安定との見出し"
+    ],
+    "stand_aside": true,
+    "missing_data": [
+      "対象日12/02の通常取引前の最新価格・材料は未収録",
+      "VIX・利回りは対象日の観測値ではなく、利回りは11/30観測"
+    ]
+  }
+}
