@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "created_utc": "2026-12-02T22:31:44+00:00",
+    "jst_date": "2026-12-03",
+    "slot": "close",
+    "input_file": "2026-12-03_close.md",
+    "input_sha256": "5f743cadf44458658b29b243622b7bd96c5f7beb7d2e3b829b51dfb62ab6d08d",
+    "prompt_version": "v3",
+    "model": "muse-spark",
+    "effort": null,
+    "elapsed_sec": null,
+    "quota_before_pct": null,
+    "quota_after_pct": null,
+    "quota_used_pct_points": null,
+    "repaired": [],
+    "recovered_from_raw": "2026-12-03_close_muse.txt"
+  },
+  "judgment": {
+    "bias": "neutral",
+    "confidence": 0.45,
+    "event_risk": "mid",
+    "key_factors": [
+      "価格の動き：5日+3.06%の上昇基調で前日は-0.15%の小幅調整",
+      "市場数値：VIXが-4.6%低下し不安後退",
+      "オプション：マックスペインが現値近辺、GEXはプラス",
+      "ニュース：NvidiaがNasdaqを圧迫、タカ派Fed観測も重し"
+    ],
+    "missing_data": [
+      "米2年・10年債利回りが12/01時点と古い"
+    ],
+    "p_up": 0.53,
+    "stand_aside": false,
+    "target_date": "2026-12-03"
+  }
+}

@@ -1,0 +1,1 @@
+{"bias":"neutral","confidence":0.45,"event_risk":"mid","key_factors":["価格の動き：5日+3.06%の上昇基調で前日は-0.15%の小幅調整","市場数値：VIXが-4.6%低下し不安後退","オプション：マックスペインが現値近辺、GEXはプラス","ニュース：NvidiaがNasdaqを圧迫、タカ派Fed観測も重し"],"missing_data":["米2年・10年債利回りが12/01時点と古い"],"p_up":0.53,"stand_aside":false,"target_date":"2026-12-03"}
