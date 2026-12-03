@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "created_utc": "2026-12-03T22:30:53+00:00",
+    "jst_date": "2026-12-04",
+    "slot": "close",
+    "input_file": "2026-12-04_close.md",
+    "input_sha256": "c867eb2fd67e0f539bb18f672cff6aae30fd1ccfa373f30355bf65edc9a6034c",
+    "prompt_version": "v3",
+    "model": "codex:gpt-6-luna",
+    "runner": "codex",
+    "effort": null,
+    "elapsed_sec": 10.0,
+    "quota_before_pct": null,
+    "quota_after_pct": null,
+    "quota_used_pct_points": null,
+    "repaired": []
+  },
+  "judgment": {
+    "target_date": "2026-12-04",
+    "bias": "neutral",
+    "p_up": 0.5,
+    "confidence": 0.38,
+    "event_risk": "high",
+    "key_factors": [
+      "経済指標: 雇用統計が本日予定され、発表前の不確実性が大きい",
+      "価格の動き: S&P500は直近5日で+2.48%だが、直近3日は上昇と下落が交錯",
+      "オプション: 前回比でATM IV +0.4pt、GEX近似 +7億、put/call建玉 +0.10",
+      "市場数値: VIXは12/03 ETに18.46、前日比+0.08（+0.4%）"
+    ],
+    "stand_aside": true,
+    "missing_data": [
+      "対象日の通常取引開始前の価格・市場データは未取得",
+      "雇用統計の結果は未発表",
+      "米2年・10年債利回りは12/02観測で、他の市場データと時点が揃っていない"
+    ]
+  }
+}
